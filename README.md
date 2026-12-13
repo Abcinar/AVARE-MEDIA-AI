@@ -73,6 +73,11 @@ This repository is the public project home and architecture entry point. It does
 
 Contribution guidelines will be added after the initial architecture and licensing decisions are finalized. Please open an issue to discuss proposals before submitting substantial changes.
 
-## License
+## Licensing
 
-No open-source license has been selected for this repository yet. Until a license is added, the default copyright rules apply; do not assume that the code or documentation may be reused, modified, or redistributed.
+- **Software source code:** GNU Affero General Public License v3.0 only (AGPL-3.0-only). See [LICENSE](LICENSE).
+- **Project documentation:** Creative Commons Attribution 4.0 International (CC BY 4.0). See [LICENSE-DOCUMENTATION.txt](LICENSE-DOCUMENTATION.txt).
+- **Brand names, logos, and trademarks:** not granted under these copyright licenses. All rights not expressly granted remain reserved.
+- Third-party components and assets remain subject to their own license terms. Their inclusion must be reviewed and documented before publication.
+
+Copyright (C) 2026 AVARE MEDIA AI contributors.
