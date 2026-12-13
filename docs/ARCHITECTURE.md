@@ -12,9 +12,18 @@ The goal is a coordinated product, not a forced merger of all source code into o
 
 ## 2. Logical layers
 
-### Shared core — planned
+### Shared core — initial foundation implemented
 
-The shared core is expected to provide cross-cutting capabilities:
+The public repository now includes a small, dependency-free Python package (`avare_core`) with versioned data contracts and unit tests. It currently validates:
+
+- OIP opportunity signals;
+- social metric snapshots with explicit manual/API/import provenance;
+- automation tasks with an optional named-human approval gate;
+- audit records for consequential actions.
+
+This is a contract foundation only, not a complete identity, orchestration, storage, or security platform. Further shared-core capabilities remain planned.
+
+The broader shared core is expected to provide cross-cutting capabilities:
 
 - configuration and environment validation;
 - task and workflow coordination;
