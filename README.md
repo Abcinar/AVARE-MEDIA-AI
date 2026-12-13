@@ -51,7 +51,7 @@ See docs/ARCHITECTURE.md for module boundaries and integration principles.
 
 ## Current scope and limitations
 
-This repository is the public project home and architecture entry point. It does **not** claim that the three modules are already integrated or that every planned capability is available here.
+This repository is the public project home and architecture entry point. It now contains an initial, dependency-free Python shared-contract package (`avare_core`) and unit tests. It does **not** claim that the three product modules are already integrated or that every planned capability is available here.
 
 - OIP currently lives in its own repository: https://github.com/Abcinar/Opportunity-Intelligence-Platform
 - Social Media Agent and Automation development currently lives in a separate private repository and is not copied here.
@@ -62,6 +62,7 @@ This repository is the public project home and architecture entry point. It does
 
 - [x] Establish the public project home and document the product direction.
 - [x] Define module boundaries and integration principles.
+- [x] Publish initial shared data contracts and unit tests.
 - [ ] Audit source modules for security, licensing, and publication readiness.
 - [ ] Define shared interfaces and data contracts.
 - [ ] Integrate OIP with the shared core.
@@ -69,9 +70,21 @@ This repository is the public project home and architecture entry point. It does
 - [ ] Integrate automation workflows and approval gates.
 - [ ] Add reproducible tests, setup instructions, and deployment guidance.
 
+## Getting started with the shared core
+
+Requirements: Python 3.11 or newer. The initial shared core has no third-party runtime dependencies.
+
+Run the tests:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+The initial contracts cover OIP opportunity signals, social metric snapshots with explicit data provenance, automation tasks with a human-approval gate, and audit records. They validate data structures; they do not connect to external services or execute publishing actions.
+
 ## Contributing
 
-Contribution guidelines will be added after the initial architecture and licensing decisions are finalized. Please open an issue to discuss proposals before submitting substantial changes.
+See [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 
 ## Licensing
 
